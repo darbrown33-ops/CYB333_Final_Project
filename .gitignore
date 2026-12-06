@@ -1,0 +1,23 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Sensitive information
+.env
+.env.*
+*.key
+secrets.json
+
+# Generated security reports
+reports/*.csv
+reports/*.txt
+
+# Private screenshots
+screenshots/
+
+# Visual Studio Code settings
+.vscode/
